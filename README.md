@@ -29,11 +29,11 @@ git init
 git add index.html README.md
 git commit -m "Add privacy policy page"
 git branch -M main
-git remote add origin https://github.com/你的用户名/erp-image-search-privacy.git
+git remote add origin https://github.com/m00476/erp-image-search-privacy.git
 git push -u origin main
 ```
 
-请将命令中的 `你的用户名` 替换为你的 GitHub 用户名。
+如果使用其他 GitHub 用户名或仓库名，请将命令中的远程地址替换为实际地址。
 
 如果你已经创建过本地 Git 仓库，只需要确认远程地址后执行：
 
@@ -58,10 +58,10 @@ git push
 启用 GitHub Pages 后，隐私政策页面网址通常为：
 
 ```text
-https://你的用户名.github.io/erp-image-search-privacy/
+https://m00476.github.io/erp-image-search-privacy/
 ```
 
-如果你的仓库名称不同，请将上方网址中的 `erp-image-search-privacy` 替换为实际仓库名称。
+如果你的 GitHub 用户名或仓库名称不同，请将上方网址中的用户名和仓库名替换为实际信息。
 
 这个公开网址可以填写到 Microsoft Edge 开发者后台的“隐私策略”输入框中。
 
